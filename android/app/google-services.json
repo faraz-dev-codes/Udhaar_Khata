@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342890495982",
+    "project_id": "udhaar-khata-9c849",
+    "storage_bucket": "udhaar-khata-9c849.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342890495982:android:74e463b6ccc04c1042d8ff",
+        "android_client_info": {
+          "package_name": "com.example.udhaar_khata"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAl0ucOQAl265VpP3Y7Km8NkXdLxB7hRjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
