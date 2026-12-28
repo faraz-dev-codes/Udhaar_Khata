@@ -1,7 +1,10 @@
 # Udhaar Khata
 
 A Flutter app that helps shopkeepers keep a record of credit (udhaar) and payments for their customers.
+## Screenshots
 
+<img src="screenshots/dashboard.png" width="200"> <img src="screenshots/customers.png" width="200">
+<img src="screenshots/voice.png" width="200"> <img src="screenshots/summary.png" width="200">
 ## Features
 
 - Sign up and log in with email verification and password reset
