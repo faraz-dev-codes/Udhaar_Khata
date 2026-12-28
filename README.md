@@ -1,17 +1,48 @@
-# udhaar_khata
+# Udhaar Khata
 
-A new Flutter project.
+A Flutter app that helps shopkeepers keep a record of credit (udhaar) and payments for their customers.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Sign up and log in with email verification and password reset
+- Dashboard with today's credit given and payments received
+- Add, search, edit and delete customers
+- Record credit and payment transactions, and correct mistakes
+- Voice entry for recording transactions
+- Daily summary and customer statements with PDF support
+- Local storage with automatic cloud sync when online
 
-A few resources to get you started if this is your first Flutter project:
+## Built with
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter and Riverpod
+- Drift (SQLite) for local data
+- Firebase Authentication, Cloud Firestore, AI and App Check
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+1. Install Flutter (Dart SDK 3.14.3 or later).
+2. Clone the repository:
+
+   ```bash
+   git clone https://github.com/faraz-dev-codes/Udhaar_Khata.git
+   cd Udhaar_Khata
+   ```
+
+3. Install the packages:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. To use your own Firebase project, run `flutterfire configure` and enable Email/Password sign-in, Firestore and Firebase AI.
+5. Run the app on an Android device or emulator:
+
+   ```bash
+   flutter run
+   ```
+
+The app uses the App Check debug provider. If App Check is enforced in Firebase, register your device's debug token in the Firebase console.
+
+## Author
+
+Muhammad Faraz
